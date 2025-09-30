@@ -1,0 +1,23 @@
+{{ form_start(form) }}
+
+<div>
+    {{ form_label(form.nom) }}
+    {{ form_widget(form.nom) }}
+    {{ form_errors(form.nom) }}
+</div>
+
+<div>
+    {{ form_label(form.genre) }}
+    {{ form_widget(form.genre) }}
+    {{ form_errors(form.genre) }}
+</div>
+
+<div>
+    {{ form_label(form.duree) }}
+    {{ form_widget(form.duree) }}
+    {{ form_errors(form.duree) }}
+</div>
+
+<button type="submit">Enregistrer</button>
+
+{{ form_end(form) }}
